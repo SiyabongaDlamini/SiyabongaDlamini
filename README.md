@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/SiyabongaDlamini/SiyabongaDlamini/main/siyabonga-signal.svg" width="100%" alt="Siyabonga M. Dlamini · Biomedical Engineering · Nicosia, Cyprus · ASCII self-portrait" />
+<img src="https://raw.githubusercontent.com/SiyabongaDlamini/SiyabongaDlamini/main/siyabonga-signal.svg?v=8b6926f" width="100%" alt="Siyabonga M. Dlamini · Biomedical Engineering · Nicosia, Cyprus · Brain drawn with cortical folds and circuit traces" />
 
 ## How does biological intelligence emerge?
 
