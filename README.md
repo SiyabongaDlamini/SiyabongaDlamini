@@ -1,96 +1,43 @@
-```text
-                         ............
-                    .......::-----:.....
-                 ...:-=++***********+++=-..
-               ..-+****************+++*****=..
-             ..=##**+++++++**######**++++++**:.
-            ..###*+====+++****%%%##*+++==+++++-.
-           ..-##*+======+**###%@%%%**++++++++==-.
-           ..=**+++++++**#%%%%@@%@@%%%#***+**+==:
-            -*#*++++++++***######++=--==++***++=-
-            +##++++**++=----==+*=-----=+##***++=-
-            -#*=++++++=+----=+#%*+=--=+..:+=--==-
-            :#=----=---*+=--=+*#*+++++++***#**+=-=-.
-           :=*+++***#####+==+#%%%#*++#%%%%%%%#*+===:
-           -=*+**#%%%%%%%*+##*#%%*##+#@@@%%#**+==+
-            -*+=+**#%%@@#=++-:-=+====+#%%%%#**+===-
-             =+===+*#%%%#**+++*#*++++*###*****+=-.
-              .:===+****+++++*###%##*++++++++==--
-                -=-====++====+=+*++++*+---======.
-                 .=--======++#%%@@@@@%*+========:
-                  -=-=====++====++++==-=+++====.
-                  =*-----=+********###*#**+=-==
-                  :*+=-. .-=+**########*+=:-=**
-                    =**+=:.  .:-=+++==:...=+###
-                      -**#*+=::.::-----=*#%%%#*.
-                        .=####*++===+*%%%%%@%*+:
-                           =#%%###*#***##%%%#++-
-                             -*%########%%%%*+*=
-                               .=***+**##%%#+#*=
-                                  .-=*#%%@#*#%+
-                                      =@@@###:
+<img src="https://raw.githubusercontent.com/SiyabongaDlamini/SiyabongaDlamini/main/siyabonga-signal.svg" width="100%" alt="Siyabonga M. Dlamini · Biomedical Engineering · Nicosia, Cyprus · ASCII self-portrait" />
 
-    siyabonga@dlamini ───────────────────────────────
+## How does biological intelligence emerge?
 
-    IDENTITY
-    Name       Siyabonga M. Dlamini
-    Field      Biomedical Engineering
-    Institution Cyprus International University
-    Based      Nicosia, Cyprus
+I’m **Siyabonga**, a biomedical engineering student at **Cyprus International University**. I’m interested in what a brain’s wiring can tell us about learning, and how we can turn electrical activity into something a computer can act on.
 
-    RESEARCH INTERESTS ──────────────────────────────
+### Two ways I’m exploring that question
 
-    01  Computational Neuroscience
-        Neural computation, brain modelling, network dynamics
+**01 &nbsp; / &nbsp; Model a brain** &nbsp; · &nbsp; [Digital Drosophila ↗](https://github.com/SiyabongaDlamini/DROSOPHILA)
 
-    02  Brain-Computer Interfaces
-        Neural decoding, signal processing, brain-machine systems
+What can a simulated fruit fly learn if its wiring stays fixed? I use the FlyWire map of the adult fruit fly brain as a starting point. The model keeps the connections between neurons fixed while allowing their strength to change. That lets me study how experience might shape a response.
 
-    03  Artificial Intelligence
-        Bio-inspired learning, adaptive systems, neural architectures
+**02 &nbsp; / &nbsp; Read a signal** &nbsp; · &nbsp; [BrainFlow · merged PR #878 ↗](https://github.com/brainflow-dev/brainflow/pull/878)
 
-    04  Biological Systems
-        Neuroplasticity, self-organisation, emergent behaviour
+A negative EEG sample was coming through as a positive number. I fixed how the PiEEG driver converts 24-bit readings into signed integers and added tests for the conversion code.
 
-    05  Physiological Modelling
-        Computational models, simulation, systems biology
+### Software you can try
 
-    06  Biomedical Signal Processing
-        Neural signals, biomedical data, computational analysis
+| Project | What it does |
+| :--- | :--- |
+| [WebBrain](https://github.com/SiyabongaDlamini/webbrain) | Ask questions about a page and automate browser tasks with your choice of language model. |
+| [iStudy](https://github.com/SiyabongaDlamini/istudy) | Track chapters and study progress beside your reading. Your data stays in the browser. |
+| StandBy | Keep a [focus timer](https://github.com/SiyabongaDlamini/standby-timer), [sticky notes](https://github.com/SiyabongaDlamini/standby-sticky), or a [Kanban board](https://github.com/SiyabongaDlamini/standby-kanban) above your work on macOS. Built in Rust. |
 
-    TECHNOLOGY ──────────────────────────────────────
+<details>
+<summary><strong>Tools I work with</strong></summary>
 
-    Languages    Python · C++ · JavaScript · TypeScript
-    Machine Learning  PyTorch · TensorFlow · Scikit-learn
-    Scientific Computing  NumPy · OpenCV · SciPy
-    Development  React · Node.js · Docker · Git
+- **Signals and modelling** · Python, NumPy, SciPy, C++
+- **Machine learning and vision** · PyTorch, TensorFlow, scikit-learn, OpenCV
+- **Applications** · Rust, TypeScript, JavaScript, React, Node.js
+- **Development** · Git, Docker
 
-    CONNECT ─────────────────────────────────────────
+</details>
 
-    LinkedIn   linkedin.com/in/siyabonga-dlamini-82aa41179
-    Instagram  @lugal_siyabonga
+### Let’s build an EEG experiment
 
-    RESEARCH PHILOSOPHY ─────────────────────────────
+I’d like to test how reliably we can move a cursor using recorded EEG. If you work on neural decoding, have a public dataset to recommend, or want to build the interface, I’d love to hear from you.
 
-    Question   How does biological intelligence emerge?
-    Approach   Model → Simulate → Experiment → Learn
-    Direction  Understanding intelligence through computation
-    Open.To    Research · Collaboration · Open Source
+[LinkedIn](https://www.linkedin.com/in/siyabonga-dlamini-82aa41179/) &nbsp; · &nbsp; [Instagram](https://www.instagram.com/lugal_siyabonga/)
 
-    ─────────────────────────────────────────────────
-    "If you have enough reasons, you can do the most
-     incredible things."
-    ─────────────────────────────────────────────────
-```
+---
 
-<div align="center">
-
-<a href="https://linkedin.com/in/siyabonga-dlamini-82aa41179"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0077B5?style=flat-square&logo=linkedin&logoColor=white" /></a>
-<a href="https://instagram.com/lugal_siyabonga"><img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=flat-square&logo=instagram&logoColor=white" /></a>
-<img src="https://komarev.com/ghpvc/?username=SiyabongaDlamini&style=flat-square&color=7EB8F7&label=PROFILE+VIEWS" />
-
-<br/>
-
-<i>Exploring the intersection of biology, computation and intelligence.</i>
-
-</div>
+*“If you have enough reasons, you can do the most incredible things.”*
